@@ -7,7 +7,7 @@
  const dialog = document.createElement('dialog');
  dialog.className = 'image-viewer';
  dialog.setAttribute('aria-label','Visor de imágenes del proyecto');
- dialog.innerHTML = '<div class="viewer-toolbar"><span class="viewer-count" aria-live="polite"></span><button type="button" class="viewer-close" aria-label="Cerrar visor" autofocus>Cerrar ×</button></div><div class="viewer-stage"><button type="button" class="viewer-prev" aria-label="Imagen anterior">←</button><img alt=""><button type="button" class="viewer-next" aria-label="Imagen siguiente">→</button></div><div class="viewer-footer"><p class="viewer-caption"></p><a class="viewer-original" target="_blank" rel="noopener noreferrer">Abrir original ↗</a></div>';
+ dialog.innerHTML = '<div class="viewer-toolbar"><span class="viewer-count"></span><button type="button" class="viewer-close" aria-label="Cerrar visor" autofocus>Cerrar ×</button></div><div class="viewer-stage"><button type="button" class="viewer-prev" aria-label="Imagen anterior">←</button><img alt=""><button type="button" class="viewer-next" aria-label="Imagen siguiente">→</button></div><div class="viewer-footer"><p class="viewer-caption" aria-live="polite" aria-atomic="true"></p><a class="viewer-original" target="_blank" rel="noopener noreferrer">Abrir original ↗</a></div>';
  document.body.append(dialog);
  const img=dialog.querySelector('img'), prev=dialog.querySelector('.viewer-prev'), next=dialog.querySelector('.viewer-next'), close=dialog.querySelector('.viewer-close');
  let index=0, opener=null, previousOverflow='';
@@ -18,8 +18,10 @@
   dialog.querySelector('.viewer-caption').textContent=link.closest('figure')?.querySelector('figcaption')?.textContent || source.alt;
   dialog.querySelector('.viewer-count').textContent=(index+1)+' / '+links.length;
   dialog.querySelector('.viewer-original').href=link.href;
+  const focused=document.activeElement;
   prev.disabled=index===0;
   next.disabled=index===links.length-1;
+  if ((focused===prev && prev.disabled) || (focused===next && next.disabled)) close.focus();
  };
  const move=direction=>{const target=index+direction;if(target>=0 && target<links.length){index=target;render();}};
  links.forEach((link,i)=>link.addEventListener('click',event=>{

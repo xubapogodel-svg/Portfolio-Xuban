@@ -102,3 +102,11 @@ dialog.image-viewer{height:max-content}
 }
 /* Keep viewer controls reachable when the dialog needs to scroll. */
 .image-viewer .viewer-toolbar,.image-viewer .viewer-stage,.image-viewer .viewer-footer{flex-shrink:0}
+
+/* Accessibility: readable cover labels, reliable keyboard focus and live errors. */
+.art .art-index,.art .art-note{font-size:10px;line-height:1.35;letter-spacing:.04em;opacity:1;color:#f3f2eb;background:#17201c;border-radius:3px;padding:3px 6px;align-self:flex-start;max-width:85%;overflow-wrap:anywhere}
+.art.brochure-cover .art-index,.art.brochure-cover .art-note{background:#0530a1;color:#fff}
+.demo-error:empty{display:block;position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;margin:0;padding:0}
+main[tabindex="-1"]:focus{outline:none}
+.case-main a[data-image-viewer]:focus-visible{outline:3px solid #426b36;outline-offset:4px}
+@media(forced-colors:active){a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid Highlight;outline-offset:3px}.filter[aria-pressed=true]{border:2px solid Highlight}.art .art-index,.art .art-note{border:1px solid CanvasText}}
