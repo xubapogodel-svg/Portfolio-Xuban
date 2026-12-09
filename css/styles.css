@@ -110,3 +110,6 @@ dialog.image-viewer{height:max-content}
 main[tabindex="-1"]:focus{outline:none}
 .case-main a[data-image-viewer]:focus-visible{outline:3px solid #426b36;outline-offset:4px}
 @media(forced-colors:active){a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid Highlight;outline-offset:3px}.filter[aria-pressed=true]{border:2px solid Highlight}.art .art-index,.art .art-note{border:1px solid CanvasText}}
+
+/* Reserve the intrinsic illustration ratio before the image has decoded. */
+.case-main .case-visual img[width="900"][height="550"]{aspect-ratio:900/550}

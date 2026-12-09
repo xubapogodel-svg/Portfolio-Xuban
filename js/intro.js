@@ -33,5 +33,5 @@
   motion.addEventListener('change', onMotion);
   document.addEventListener('visibilitychange', onVisibility);
   window.addEventListener('pagehide', close);
-  timeout = setTimeout(close, 2200);
+  timeout = setTimeout(close, 1750);
 })();

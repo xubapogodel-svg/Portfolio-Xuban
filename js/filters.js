@@ -27,14 +27,18 @@
   const progress = document.querySelector('.reading-progress');
   let frame = false;
   const update = () => {
+    if (!progress || reduced.matches) { frame = false; return; }
     const max = document.documentElement.scrollHeight - window.innerHeight;
     if (progress) progress.style.transform = `scaleX(${max > 0 ? Math.max(0, Math.min(1, window.scrollY / max)) : 0})`;
     frame = false;
   };
-  const request = () => { if (!frame) {frame = true; requestAnimationFrame(update);} };
-  window.addEventListener('scroll', request, {passive:true});
-  window.addEventListener('resize', request, {passive:true});
-  update();
+  const request = () => { if (progress && !reduced.matches && !frame) {frame = true; requestAnimationFrame(update);} };
+  if (progress) {
+    window.addEventListener('scroll', request, {passive:true});
+    window.addEventListener('resize', request, {passive:true});
+    reduced.addEventListener?.('change', request);
+    update();
+  }
   if (!reduced.matches && 'IntersectionObserver' in window) {
     observer = new IntersectionObserver(entries => {
       let cardIndex = 0;
