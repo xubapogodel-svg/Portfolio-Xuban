@@ -8,6 +8,8 @@
  dialog.className = 'image-viewer';
  dialog.setAttribute('aria-label','Visor de imágenes del proyecto');
  dialog.innerHTML = '<div class="viewer-toolbar"><span class="viewer-count"></span><button type="button" class="viewer-close" aria-label="Cerrar visor" autofocus>Cerrar ×</button></div><div class="viewer-stage"><button type="button" class="viewer-prev" aria-label="Imagen anterior">←</button><img alt=""><button type="button" class="viewer-next" aria-label="Imagen siguiente">→</button></div><div class="viewer-footer"><p class="viewer-caption" aria-live="polite" aria-atomic="true"></p><a class="viewer-original" target="_blank" rel="noopener noreferrer">Abrir original ↗</a></div>';
+ // The original-image link must have a valid destination even before the viewer opens.
+ dialog.querySelector('.viewer-original').href=links[0].href;
  document.body.append(dialog);
  const img=dialog.querySelector('img'), prev=dialog.querySelector('.viewer-prev'), next=dialog.querySelector('.viewer-next'), close=dialog.querySelector('.viewer-close');
  let index=0, opener=null, previousOverflow='';
