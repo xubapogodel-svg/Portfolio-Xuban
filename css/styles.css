@@ -83,3 +83,20 @@ dialog.image-viewer[open]{display:flex;flex-direction:column;gap:12px}
 .viewer-original{flex-shrink:0;text-decoration:none}
 @media(max-width:600px){.case-jump{gap:4px 14px}.case-jump strong{flex-basis:100%}.case-main .case-nav{gap:6px}.case-main .case-nav a{padding:10px 8px;min-height:90px}.case-nav a strong{font-size:12px}.viewer-stage{grid-template-columns:36px minmax(0,1fr) 36px;gap:4px}.viewer-stage button{padding:4px;min-width:0}.viewer-footer{align-items:flex-start;flex-direction:column}.viewer-stage img{max-height:56vh;max-height:56dvh}}
 @media(max-width:360px){.case-main .case-nav{grid-template-columns:repeat(2,minmax(0,1fr))}.case-nav .case-all{grid-column:1/-1;grid-row:2}.case-nav .case-empty{display:none}.case-nav .case-next{grid-column:2}}
+
+
+/* Device audit refinements: bounded gutters and full-width mobile image preview. */
+.wrap{padding-inline:clamp(18px,6vw,80px)}
+.nav-links a{display:inline-flex;align-items:center;min-height:44px}
+dialog.image-viewer{height:max-content}
+@media(max-width:600px){
+ .viewer-stage{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .viewer-stage img{grid-column:1/-1;grid-row:1;max-height:60dvh}
+ .viewer-prev{grid-column:1;grid-row:2;justify-self:start;min-width:44px}
+ .viewer-next{grid-column:2;grid-row:2;justify-self:end;min-width:44px}
+}
+@media(max-height:500px) and (orientation:landscape){
+ .viewer-stage img{max-height:42dvh}
+ dialog.image-viewer{padding:10px;gap:6px}
+ .viewer-caption{font-size:12px}
+}
