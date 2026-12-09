@@ -1,0 +1,40 @@
+/* Progressive image viewer. Existing image links remain usable without JavaScript. */
+(() => {
+ 'use strict';
+ if (!window.HTMLDialogElement || !HTMLDialogElement.prototype.showModal) return;
+ const links = Array.from(document.querySelectorAll('a[data-image-viewer]'));
+ if (!links.length) return;
+ const dialog = document.createElement('dialog');
+ dialog.className = 'image-viewer';
+ dialog.setAttribute('aria-label','Visor de imágenes del proyecto');
+ dialog.innerHTML = '<div class="viewer-toolbar"><span class="viewer-count" aria-live="polite"></span><button type="button" class="viewer-close" aria-label="Cerrar visor" autofocus>Cerrar ×</button></div><div class="viewer-stage"><button type="button" class="viewer-prev" aria-label="Imagen anterior">←</button><img alt=""><button type="button" class="viewer-next" aria-label="Imagen siguiente">→</button></div><div class="viewer-footer"><p class="viewer-caption"></p><a class="viewer-original" target="_blank" rel="noopener noreferrer">Abrir original ↗</a></div>';
+ document.body.append(dialog);
+ const img=dialog.querySelector('img'), prev=dialog.querySelector('.viewer-prev'), next=dialog.querySelector('.viewer-next'), close=dialog.querySelector('.viewer-close');
+ let index=0, opener=null, previousOverflow='';
+ const render=()=>{
+  const link=links[index], source=link.querySelector('img');
+  img.src=link.href;
+  img.alt=source.alt;
+  dialog.querySelector('.viewer-caption').textContent=link.closest('figure')?.querySelector('figcaption')?.textContent || source.alt;
+  dialog.querySelector('.viewer-count').textContent=(index+1)+' / '+links.length;
+  dialog.querySelector('.viewer-original').href=link.href;
+  prev.disabled=index===0;
+  next.disabled=index===links.length-1;
+ };
+ const move=direction=>{const target=index+direction;if(target>=0 && target<links.length){index=target;render();}};
+ links.forEach((link,i)=>link.addEventListener('click',event=>{
+  if(event.defaultPrevented||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey||event.button!==0) return;
+  event.preventDefault();
+  index=i; opener=link; previousOverflow=document.documentElement.style.overflow;
+  render();
+  try{dialog.showModal();document.documentElement.style.overflow='hidden';close.focus();}catch{location.href=link.href;}
+ }));
+ prev.addEventListener('click',()=>move(-1));
+ next.addEventListener('click',()=>move(1));
+ close.addEventListener('click',()=>dialog.close());
+ dialog.addEventListener('keydown',event=>{
+  if(event.key==='ArrowLeft'||event.key==='ArrowRight'){event.preventDefault();move(event.key==='ArrowLeft'?-1:1);}
+ });
+ dialog.addEventListener('click',event=>{if(event.target===dialog)dialog.close();});
+ dialog.addEventListener('close',()=>{document.documentElement.style.overflow=previousOverflow;img.removeAttribute('src');opener?.focus({preventScroll:true});});
+})();

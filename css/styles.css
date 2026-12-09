@@ -51,3 +51,35 @@ input:focus-visible,select:focus-visible,summary:focus-visible,[tabindex="0"]:fo
  @keyframes editorial-shutter{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0)}}
 }
 @media(prefers-reduced-motion:reduce){.hero-line,.project.reveal.entered{animation:none!important;transform:none;clip-path:none;opacity:1}::view-transition-old(root),::view-transition-new(root){animation:none!important}}
+
+/* Case-study reading and image detail */
+.case-jump{display:flex;align-items:baseline;gap:12px 20px;flex-wrap:wrap;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px 0;margin:20px 0 30px}
+.case-jump strong{font:11px/1.5 monospace;letter-spacing:.07em;color:var(--muted);text-transform:uppercase}
+.case-jump a{display:inline-flex;align-items:center;min-height:44px;font-size:13px;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.case-section[id],.evidence[id],.model-gallery[id],.brochure-gallery[id],.demo[id]{scroll-margin-top:16px}
+.case-main .case-section p{max-width:76ch}
+.case-main .case-visual img{height:auto;aspect-ratio:auto;object-fit:contain}
+.case-main .model-grid img{object-fit:contain;background:#e8e7e0}
+.case-main a[data-image-viewer]{position:relative;display:block;cursor:zoom-in}
+.case-main a[data-image-viewer]::after{content:'Ampliar ↗';position:absolute;right:10px;bottom:10px;background:#17201c;color:#f3f2eb;border:1px solid #87978b;border-radius:20px;padding:5px 10px;font-size:11px;font-weight:600;pointer-events:none}
+.case-main .case-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:12px}
+.case-main .case-nav a{min-width:0;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;text-decoration:none;padding:14px 12px;border:1px solid var(--line);border-radius:4px;min-height:76px;overflow-wrap:anywhere}
+.case-main .case-nav a:hover{background:#e8ebdf;border-color:#78906c}
+.case-nav a small{font-size:11px;color:var(--muted);margin-bottom:5px}
+.case-nav a strong{font-size:14px;line-height:1.3}
+.case-nav .case-all{align-items:center!important;text-align:center}
+.case-nav .case-next{align-items:flex-end!important;text-align:right}
+.case-nav .case-empty{min-width:0}
+dialog.image-viewer{position:fixed;inset:0;margin:auto;padding:16px;box-sizing:border-box;width:min(1100px,96vw);max-width:96vw;height:auto;max-height:94vh;max-height:94dvh;border:1px solid #66766b;border-radius:6px;color:#f3f2eb;background:#17201c;overflow:auto;box-shadow:0 12px 60px #0006}
+dialog.image-viewer[open]{display:flex;flex-direction:column;gap:12px}
+.image-viewer::backdrop{background:#101812e8}
+.viewer-toolbar,.viewer-footer{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.viewer-stage{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:center;gap:8px;min-height:0}
+.viewer-stage img{width:100%;height:auto;max-height:66vh;max-height:66dvh;object-fit:contain;display:block}
+.image-viewer button,.viewer-original{min-height:44px;display:inline-flex;justify-content:center;align-items:center;border:1px solid #87978b;border-radius:24px;padding:8px 12px;background:transparent;color:#f3f2eb;font:inherit;font-size:13px}
+.image-viewer button:disabled{opacity:.35;cursor:default}
+.image-viewer button:focus-visible,.viewer-original:focus-visible{outline:2px solid #d6ed91;outline-offset:3px}
+.viewer-caption{font-size:13px;margin:0;max-width:70ch;overflow-wrap:anywhere}
+.viewer-original{flex-shrink:0;text-decoration:none}
+@media(max-width:600px){.case-jump{gap:4px 14px}.case-jump strong{flex-basis:100%}.case-main .case-nav{gap:6px}.case-main .case-nav a{padding:10px 8px;min-height:90px}.case-nav a strong{font-size:12px}.viewer-stage{grid-template-columns:36px minmax(0,1fr) 36px;gap:4px}.viewer-stage button{padding:4px;min-width:0}.viewer-footer{align-items:flex-start;flex-direction:column}.viewer-stage img{max-height:56vh;max-height:56dvh}}
+@media(max-width:360px){.case-main .case-nav{grid-template-columns:repeat(2,minmax(0,1fr))}.case-nav .case-all{grid-column:1/-1;grid-row:2}.case-nav .case-empty{display:none}.case-nav .case-next{grid-column:2}}
