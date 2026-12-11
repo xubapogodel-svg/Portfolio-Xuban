@@ -23,7 +23,7 @@ function loan(principal,annual,months){
 }
 const api={exposure,stock,loan};if(typeof module!=='undefined'&&module.exports)module.exports=api;
 if(typeof document==='undefined')return;
-const fmt=n=>n.toLocaleString('es-ES');const euro=n=>n.toLocaleString('es-ES',{style:'currency',currency:'EUR'});
+const lang=document.documentElement.lang;const locale=({es:'es-ES',eu:'eu-ES',en:'en-GB'})[lang]||'es-ES';const labels={"eu":{"Parte no válido":"Lan-parte baliogabea","El total supera 480 minutos en la jornada ficticia.":"Fikziozko lanaldiko guztizkoak 480 minutu gainditzen ditu.","Revisa las cantidades: objetivo ≥ mínimo y salidas ≤ stock disponible.":"Berrikusi kantitateak: helburua ≥ gutxienekoa eta irteerak ≤ stock erabilgarria.","Revisa importe, interés y plazo.":"Berrikusi zenbatekoa, interesa eta epea.","Trabajador ":"Langilea ","Día ":"Eguna "," uds.":" unit.","Reponer":"Hornitu berriz","Suficiente":"Nahikoa"},"en":{"Parte no válido":"Invalid work record","El total supera 480 minutos en la jornada ficticia.":"The total exceeds 480 minutes in the fictitious working day.","Revisa las cantidades: objetivo ≥ mínimo y salidas ≤ stock disponible.":"Check quantities: target ≥ minimum and outgoing stock ≤ available stock.","Revisa importe, interés y plazo.":"Check the amount, interest rate and term.","Trabajador ":"Worker ","Día ":"Day "," uds.":" units","Reponer":"Replenish","Suficiente":"Sufficient"}};const tr=s=>labels[lang]?.[s]||s;const fmt=n=>n.toLocaleString(locale);const euro=n=>n.toLocaleString(locale,{style:'currency',currency:'EUR'});
 const panel=document.querySelector('[data-demo]');if(!panel)return;
 const form=panel.querySelector('form'), result=panel.querySelector('.demo-result'), error=panel.querySelector('.demo-error');
 const set=(key,value)=>{const el=panel.querySelector('[data-value="'+key+'"]');if(el)el.textContent=value;};
@@ -32,15 +32,15 @@ let records=[];
 const sample=()=>[{worker:'A',day:'01',minutes:90},{worker:'B',day:'01',minutes:60},{worker:'A',day:'02',minutes:45}];
 function render(){error.textContent='';try{
  if(panel.dataset.demo==='ptp'){
- const s=exposure(records);set('minutes',fmt(s.minutes)+' min');set('days',fmt(s.days));set('parts',fmt(s.parts));const tbody=panel.querySelector('tbody');tbody.replaceChildren();records.forEach(r=>{const tr=document.createElement('tr');['Trabajador '+r.worker,'Día '+r.day,fmt(r.minutes)+' min'].forEach(v=>{const td=document.createElement('td');td.textContent=v;tr.append(td);});tbody.append(tr);});
+ const s=exposure(records);set('minutes',fmt(s.minutes)+' min');set('days',fmt(s.days));set('parts',fmt(s.parts));const tbody=panel.querySelector('tbody');tbody.replaceChildren();records.forEach(r=>{const tr=document.createElement('tr');[tr('Trabajador ')+r.worker,tr('Día ')+r.day,fmt(r.minutes)+' min'].forEach(v=>{const td=document.createElement('td');td.textContent=v;tr.append(td);});tbody.append(tr);});
  }else if(panel.dataset.demo==='stock'){
- const s=stock(get('initial'),get('entries'),get('exits'),get('minimum'),get('target'));set('balance',fmt(s.balance)+' uds.');set('order',fmt(s.order)+' uds.');set('status',s.low?'Reponer':'Suficiente');panel.dataset.low=String(s.low);
+ const s=stock(get('initial'),get('entries'),get('exits'),get('minimum'),get('target'));set('balance',fmt(s.balance)+tr(' uds.'));set('order',fmt(s.order)+tr(' uds.'));set('status',s.low?tr('Reponer'):tr('Suficiente'));panel.dataset.low=String(s.low);
  }else{
  const s=loan(get('principal'),get('annual'),get('months'));set('payment',euro(s.payment));set('interest',euro(s.interest));set('total',euro(s.total));const tbody=panel.querySelector('tbody');tbody.replaceChildren();const rows=s.rows.length<=4?s.rows:[...s.rows.slice(0,3),s.rows[s.rows.length-1]];rows.forEach(r=>{const tr=document.createElement('tr');[fmt(r.n),euro(r.paid),euro(r.interest),euro(r.balance)].forEach(v=>{const td=document.createElement('td');td.textContent=v;tr.append(td);});tbody.append(tr);});
  }
  result.hidden=false;
- }catch(e){error.textContent=e.message;result.hidden=true;}}
-form.addEventListener('submit',e=>{e.preventDefault();if(panel.dataset.demo==='ptp'){const row={worker:form.elements.worker.value,day:form.elements.day.value,minutes:get('minutes')};try{exposure([...records,row]);records.push(row);}catch(e){error.textContent=e.message;return;}}render();});
+ }catch(e){error.textContent=tr(e.message);result.hidden=true;}}
+form.addEventListener('submit',e=>{e.preventDefault();if(panel.dataset.demo==='ptp'){const row={worker:form.elements.worker.value,day:form.elements.day.value,minutes:get('minutes')};try{exposure([...records,row]);records.push(row);}catch(e){error.textContent=tr(e.message);return;}}render();});
 form.addEventListener('reset',()=>{records=sample();setTimeout(render,0);});
 if(panel.dataset.demo==='ptp')records=sample();render();
 })(typeof globalThis==='undefined'?this:globalThis);

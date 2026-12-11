@@ -37,7 +37,7 @@
     });
     grid?.classList.toggle('filtered', !all);
     cards.filter(el => !el.hidden).forEach(observeReveal);
-    if (status) status.textContent = `${visible} proyectos visibles`;
+    if (status) status.textContent = `${visible} ${{es:'proyectos visibles',eu:'proiektu ikusgai',en:'projects visible'}[document.documentElement.lang]||'proyectos visibles'}`;
     if (count) count.textContent = `${String(visible).padStart(2,'0')} / ${String(cards.length).padStart(2,'0')}`;
   }));
   const progress = document.querySelector('.reading-progress');
