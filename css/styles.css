@@ -173,3 +173,6 @@ html[lang="eu"] .art-type{overflow-wrap:anywhere}
 .art.meridian-cover{background:#121416}.art.meridian-cover img{object-fit:contain;object-position:right center;width:70%;height:100%}.art.meridian-cover:before{background:linear-gradient(90deg,#121416 0%,#121416 24%,transparent 55%)}.meridian-cover .art-type{color:#e2c78e;max-width:38%;font-size:clamp(20px,4vw,48px)}.meridian-cover .art-type span{display:block;font-size:.55em;color:#e7dfd1}
 @media(min-width:751px){.projects:not(.filtered) .meridian-project{grid-column:span 12}.projects:not(.filtered) .meridian-project .art{aspect-ratio:2.55}.projects:not(.filtered) .project:nth-child(5){grid-column:span 6}.projects:not(.filtered) .project:nth-child(5) .art{padding:24px}.projects:not(.filtered) .project:nth-child(5) .art-note{font-size:10px}}
 @media(max-width:420px){.art.meridian-cover .art-type{font-size:clamp(18px,6vw,27px)}}
+
+/* Portfolio introduction and technical validation note */
+.hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;max-width:100%}.hero-cv{font-size:14px;white-space:nowrap;min-height:44px}.case-section .case-technical-note{font-size:14px;margin-top:14px;padding-top:12px;border-top:1px solid var(--line);line-height:1.55}.hero-copy .eyebrow{flex-wrap:wrap;row-gap:5px}.hero-copy .eyebrow .dot{flex-shrink:0}
