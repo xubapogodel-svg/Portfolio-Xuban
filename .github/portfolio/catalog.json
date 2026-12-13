@@ -1,0 +1,237 @@
+{
+  "version": 1,
+  "projects": [
+    {
+      "slug": "meridian",
+      "category": "Gestión y finanzas",
+      "featured": true,
+      "extraClass": "meridian-project",
+      "translations": {
+        "es": {
+          "aria": "Ver caso de estudio de Meridian",
+          "art": "<div class=\"art meridian-cover original-cover\"><img alt=\"Inicio de Meridian Demo\" decoding=\"async\" width=\"1440\" height=\"1125\" loading=\"lazy\" src=\"assets/meridian/inicio-demo.webp\"/><span class=\"art-index\">01 / 08</span><div class=\"art-type\">MERIDIAN<span>1.0</span></div><span class=\"art-note\">Captura real · Datos ficticios</span></div>",
+          "category": "Gestión y finanzas",
+          "title": "Meridian",
+          "description": "Aplicación de finanzas personales para gestionar cuentas, patrimonio, inversiones y metas."
+        },
+        "eu": {
+          "aria": "Ikusi Meridian kasu-azterketa",
+          "art": "<div class=\"art meridian-cover original-cover\"><img alt=\"Meridian demoaren hasiera\" decoding=\"async\" width=\"1440\" height=\"1125\" loading=\"lazy\" src=\"../assets/meridian/inicio-demo.webp\"/><span class=\"art-index\">01 / 08</span><div class=\"art-type\">MERIDIAN<span>1.0</span></div><span class=\"art-note\">Pantaila-argazkia · Fikziozko datuak</span></div>",
+          "category": "Kudeaketa eta finantzak",
+          "title": "Meridian",
+          "description": "Kontuak, ondarea, inbertsioak eta helburuak kudeatzeko finantza pertsonalen aplikazioa."
+        },
+        "en": {
+          "aria": "View Meridian case study",
+          "art": "<div class=\"art meridian-cover original-cover\"><img alt=\"Meridian Demo home\" decoding=\"async\" width=\"1440\" height=\"1125\" loading=\"lazy\" src=\"../assets/meridian/inicio-demo.webp\"/><span class=\"art-index\">01 / 08</span><div class=\"art-type\">MERIDIAN<span>1.0</span></div><span class=\"art-note\">Actual screenshot · Fictitious data</span></div>",
+          "category": "Management and finance",
+          "title": "Meridian",
+          "description": "A personal finance app for managing accounts, net worth, investments and goals."
+        }
+      }
+    },
+    {
+      "slug": "control-ptp",
+      "category": "Gestión y finanzas",
+      "featured": true,
+      "extraClass": "",
+      "translations": {
+        "es": {
+          "aria": "Ver caso de estudio de Control PTP",
+          "art": "<div class=\"art ptp illustrated\"><img alt=\"\" decoding=\"async\" width=\"900\" height=\"550\" loading=\"lazy\" src=\"assets/ptp.svg\"/><span class=\"art-index\">02 / 08</span><div class=\"art-type\">Forms <i>↗</i><span>Excel</span></div><span class=\"art-note\">Proceso ilustrado · Forms y Excel</span></div>",
+          "category": "Gestión y finanzas",
+          "title": "Control PTP",
+          "description": "Automatización del registro y cálculo de complementos salariales."
+        },
+        "eu": {
+          "aria": "Ikusi Control PTP kasu-azterketa",
+          "art": "<div class=\"art ptp illustrated\"><img alt=\"\" decoding=\"async\" width=\"900\" height=\"550\" loading=\"lazy\" src=\"../assets/ptp-eu.svg\"/><span class=\"art-index\">02 / 08</span><div class=\"art-type\">Forms <i>↗</i><span>Excel</span></div><span class=\"art-note\">Prozesu ilustratua · Forms eta Excel</span></div>",
+          "category": "Kudeaketa eta finantzak",
+          "title": "Control PTP",
+          "description": "Soldata-osagarrien erregistroa eta kalkulua automatizatzea."
+        },
+        "en": {
+          "aria": "View Control PTP case study",
+          "art": "<div class=\"art ptp illustrated\"><img alt=\"\" decoding=\"async\" width=\"900\" height=\"550\" loading=\"lazy\" src=\"../assets/ptp-en.svg\"/><span class=\"art-index\">02 / 08</span><div class=\"art-type\">Forms <i>↗</i><span>Excel</span></div><span class=\"art-note\">Illustrated process · Forms and Excel</span></div>",
+          "category": "Management and finance",
+          "title": "Control PTP",
+          "description": "Automating the recording and calculation of salary supplements."
+        }
+      }
+    },
+    {
+      "slug": "elkarklik-zurrut",
+      "category": "Web y apps",
+      "featured": true,
+      "extraClass": "",
+      "translations": {
+        "es": {
+          "aria": "Ver caso de estudio de ElkarKlik · Zurrut",
+          "art": "<div class=\"art zurrut illustrated\"><img alt=\"\" decoding=\"async\" width=\"900\" height=\"550\" loading=\"lazy\" src=\"assets/elkarklik-zurrut.svg\"/><span class=\"art-index\">03 / 08</span><div class=\"art-type\">ELKAR<span>KLIK.</span></div><span class=\"art-note\">Proceso colaborativo · WordPress</span></div>",
+          "category": "Web y apps",
+          "title": "ElkarKlik · Zurrut",
+          "description": "Una web para acercar un club de baloncesto a su comunidad."
+        },
+        "eu": {
+          "aria": "Ikusi ElkarKlik · Zurrut kasu-azterketa",
+          "art": "<div class=\"art zurrut illustrated\"><img alt=\"\" decoding=\"async\" width=\"900\" height=\"550\" loading=\"lazy\" src=\"../assets/elkarklik-zurrut.svg\"/><span class=\"art-index\">03 / 08</span><div class=\"art-type\">ELKAR<span>KLIK.</span></div><span class=\"art-note\">Lankidetza-prozesua · WordPress</span></div>",
+          "category": "Webguneak eta aplikazioak",
+          "title": "ElkarKlik · Zurrut",
+          "description": "Saskibaloi-kluba bere komunitatera hurbiltzeko webgunea."
+        },
+        "en": {
+          "aria": "View ElkarKlik · Zurrut case study",
+          "art": "<div class=\"art zurrut illustrated\"><img alt=\"\" decoding=\"async\" width=\"900\" height=\"550\" loading=\"lazy\" src=\"../assets/elkarklik-zurrut.svg\"/><span class=\"art-index\">03 / 08</span><div class=\"art-type\">ELKAR<span>KLIK.</span></div><span class=\"art-note\">Collaborative process · WordPress</span></div>",
+          "category": "Web and apps",
+          "title": "ElkarKlik · Zurrut",
+          "description": "A website bringing a basketball club closer to its community."
+        }
+      }
+    },
+    {
+      "slug": "velaris",
+      "category": "Web y apps",
+      "featured": true,
+      "extraClass": "",
+      "translations": {
+        "es": {
+          "aria": "Ver caso de estudio de VELARIS Automobili",
+          "art": "<div class=\"art velaris\"><img alt=\"Concepto de automóvil VELARIS creado para el proyecto\" decoding=\"async\" height=\"810\" loading=\"lazy\" src=\"assets/velaris/hero-aurelia.webp\" width=\"1440\"/><span class=\"art-index\">04 / 08</span><div class=\"art-type\">VELARIS</div><span class=\"art-note\">Recursos visuales originales · IA</span></div>",
+          "category": "Web y apps",
+          "title": "VELARIS Automobili",
+          "description": "Una experiencia digital de automoción de lujo."
+        },
+        "eu": {
+          "aria": "Ikusi VELARIS Automobili kasu-azterketa",
+          "art": "<div class=\"art velaris\"><img alt=\"Proiekturako sortutako VELARIS autoaren kontzeptua\" decoding=\"async\" height=\"810\" loading=\"lazy\" src=\"../assets/velaris/hero-aurelia.webp\" width=\"1440\"/><span class=\"art-index\">04 / 08</span><div class=\"art-type\">VELARIS</div><span class=\"art-note\">Jatorrizko baliabide bisualak · AA</span></div>",
+          "category": "Webguneak eta aplikazioak",
+          "title": "VELARIS Automobili",
+          "description": "Luxuzko automobilgintzako esperientzia digitala."
+        },
+        "en": {
+          "aria": "View VELARIS Automobili case study",
+          "art": "<div class=\"art velaris\"><img alt=\"VELARIS car concept created for the project\" decoding=\"async\" height=\"810\" loading=\"lazy\" src=\"../assets/velaris/hero-aurelia.webp\" width=\"1440\"/><span class=\"art-index\">04 / 08</span><div class=\"art-type\">VELARIS</div><span class=\"art-note\">Original visual assets · AI</span></div>",
+          "category": "Web and apps",
+          "title": "VELARIS Automobili",
+          "description": "A digital luxury automotive experience."
+        }
+      }
+    },
+    {
+      "slug": "salle-lan",
+      "category": "Empresa",
+      "featured": true,
+      "extraClass": "",
+      "translations": {
+        "es": {
+          "aria": "Ver caso de estudio de SALLE-LAN",
+          "art": "<div class=\"art salle brochure-cover\"><img alt=\"Portada original del catálogo SALLE-LAN 2026–2027\" decoding=\"async\" height=\"1060\" loading=\"lazy\" src=\"assets/evidencias/salle-lan-portada.webp\" width=\"467\"/><span class=\"art-index\">05 / 08</span><span class=\"art-note\">Diseño original · Feria 2026</span></div>",
+          "category": "Empresa",
+          "title": "SALLE-LAN",
+          "description": "Diseño de comunicación comercial para una feria."
+        },
+        "eu": {
+          "aria": "Ikusi SALLE-LAN kasu-azterketa",
+          "art": "<div class=\"art salle brochure-cover\"><img alt=\"SALLE-LAN 2026–2027 katalogoaren jatorrizko azala\" decoding=\"async\" height=\"1060\" loading=\"lazy\" src=\"../assets/evidencias/salle-lan-portada.webp\" width=\"467\"/><span class=\"art-index\">05 / 08</span><span class=\"art-note\">Jatorrizko diseinua · 2026ko azoka</span></div>",
+          "category": "Enpresa",
+          "title": "SALLE-LAN",
+          "description": "Azoka baterako merkataritza-komunikazioaren diseinua."
+        },
+        "en": {
+          "aria": "View SALLE-LAN case study",
+          "art": "<div class=\"art salle brochure-cover\"><img alt=\"Original cover of the SALLE-LAN 2026–2027 catalogue\" decoding=\"async\" height=\"1060\" loading=\"lazy\" src=\"../assets/evidencias/salle-lan-portada.webp\" width=\"467\"/><span class=\"art-index\">05 / 08</span><span class=\"art-note\">Original design · 2026 trade fair</span></div>",
+          "category": "Business",
+          "title": "SALLE-LAN",
+          "description": "Commercial communication design for a trade fair."
+        }
+      }
+    },
+    {
+      "slug": "almacen",
+      "category": "Gestión y finanzas",
+      "featured": false,
+      "extraClass": "",
+      "translations": {
+        "es": {
+          "aria": "Ver caso de estudio de Gestión de almacén",
+          "art": "<div class=\"art stock illustrated\"><img alt=\"\" decoding=\"async\" width=\"900\" height=\"550\" loading=\"lazy\" src=\"assets/almacen.svg\"/><span class=\"art-index\">06 / 08</span><div class=\"art-type\">Stock<span>→ Compra</span></div><span class=\"art-note\">Datos ficticios · demostración</span></div>",
+          "category": "Gestión y finanzas",
+          "title": "Gestión de almacén",
+          "description": "Mejora de una herramienta Excel de aprovisionamiento."
+        },
+        "eu": {
+          "aria": "Ikusi Biltegiaren kudeaketa kasu-azterketa",
+          "art": "<div class=\"art stock illustrated\"><img alt=\"\" decoding=\"async\" width=\"900\" height=\"550\" loading=\"lazy\" src=\"../assets/almacen-eu.svg\"/><span class=\"art-index\">06 / 08</span><div class=\"art-type\">Stock<span>→ Erosketa</span></div><span class=\"art-note\">Fikziozko datuak · demoa</span></div>",
+          "category": "Kudeaketa eta finantzak",
+          "title": "Biltegiaren kudeaketa",
+          "description": "Hornikuntzarako Excel tresna baten hobekuntza."
+        },
+        "en": {
+          "aria": "View Warehouse management case study",
+          "art": "<div class=\"art stock illustrated\"><img alt=\"\" decoding=\"async\" width=\"900\" height=\"550\" loading=\"lazy\" src=\"../assets/almacen-en.svg\"/><span class=\"art-index\">06 / 08</span><div class=\"art-type\">Stock<span>→ Purchase</span></div><span class=\"art-note\">Fictitious data · demo</span></div>",
+          "category": "Management and finance",
+          "title": "Warehouse management",
+          "description": "Improving an Excel procurement tool."
+        }
+      }
+    },
+    {
+      "slug": "vida-organizada",
+      "category": "Web y apps",
+      "featured": false,
+      "extraClass": "",
+      "translations": {
+        "es": {
+          "aria": "Ver caso de estudio de Vida Organizada",
+          "art": "<div class=\"art vida illustrated\"><img alt=\"\" decoding=\"async\" width=\"900\" height=\"550\" loading=\"lazy\" src=\"assets/vida-organizada.svg\"/><span class=\"art-index\">07 / 08</span><div class=\"art-type\">Vida<span>Organizada.</span></div><span class=\"art-note\">Esquema funcional · no captura</span></div>",
+          "category": "Web y apps",
+          "title": "Vida Organizada",
+          "description": "Una aplicación para organizar documentación personal."
+        },
+        "eu": {
+          "aria": "Ikusi Vida Organizada kasu-azterketa",
+          "art": "<div class=\"art vida illustrated\"><img alt=\"\" decoding=\"async\" width=\"900\" height=\"550\" loading=\"lazy\" src=\"../assets/vida-organizada-eu.svg\"/><span class=\"art-index\">07 / 08</span><div class=\"art-type\">Vida<span>Organizada.</span></div><span class=\"art-note\">Funtzionamenduaren eskema · ez pantaila-argazkia</span></div>",
+          "category": "Webguneak eta aplikazioak",
+          "title": "Vida Organizada",
+          "description": "Dokumentazio pertsonala antolatzeko aplikazioa."
+        },
+        "en": {
+          "aria": "View Vida Organizada case study",
+          "art": "<div class=\"art vida illustrated\"><img alt=\"\" decoding=\"async\" width=\"900\" height=\"550\" loading=\"lazy\" src=\"../assets/vida-organizada-en.svg\"/><span class=\"art-index\">07 / 08</span><div class=\"art-type\">Vida<span>Organizada.</span></div><span class=\"art-note\">Functional diagram · not a screenshot</span></div>",
+          "category": "Web and apps",
+          "title": "Vida Organizada",
+          "description": "An app for organising personal documents."
+        }
+      }
+    },
+    {
+      "slug": "financiacion",
+      "category": "Gestión y finanzas",
+      "featured": false,
+      "extraClass": "",
+      "translations": {
+        "es": {
+          "aria": "Ver caso de estudio de Financiación empresarial",
+          "art": "<div class=\"art fin illustrated\"><img alt=\"\" decoding=\"async\" width=\"900\" height=\"550\" loading=\"lazy\" src=\"assets/financiacion.svg\"/><span class=\"art-index\">08 / 08</span><div class=\"art-type\">Análisis<span>financiero.</span></div><span class=\"art-note\">Supuestos del caso académico</span></div>",
+          "category": "Gestión y finanzas",
+          "title": "Financiación empresarial",
+          "description": "Investigación y comparación de productos bancarios."
+        },
+        "eu": {
+          "aria": "Ikusi Enpresen finantzaketa kasu-azterketa",
+          "art": "<div class=\"art fin illustrated\"><img alt=\"\" decoding=\"async\" width=\"900\" height=\"550\" loading=\"lazy\" src=\"../assets/financiacion-eu.svg\"/><span class=\"art-index\">08 / 08</span><div class=\"art-type\">Finantza-<span>analisia.</span></div><span class=\"art-note\">Kasu akademikoaren hipotesiak</span></div>",
+          "category": "Kudeaketa eta finantzak",
+          "title": "Enpresen finantzaketa",
+          "description": "Banku-produktuen ikerketa eta alderaketa."
+        },
+        "en": {
+          "aria": "View Business financing case study",
+          "art": "<div class=\"art fin illustrated\"><img alt=\"\" decoding=\"async\" width=\"900\" height=\"550\" loading=\"lazy\" src=\"../assets/financiacion-en.svg\"/><span class=\"art-index\">08 / 08</span><div class=\"art-type\">Financial<span>analysis.</span></div><span class=\"art-note\">Academic case assumptions</span></div>",
+          "category": "Management and finance",
+          "title": "Business financing",
+          "description": "Research and comparison of banking products."
+        }
+      }
+    }
+  ]
+}

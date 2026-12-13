@@ -1,0 +1,15 @@
+'use strict';
+const assert=require('node:assert/strict');
+const {exposure,stock,loan}=require('../../js/demos.js');
+assert.deepEqual(exposure([{worker:'A',day:'01',minutes:100},{worker:'A',day:'01',minutes:50}]),{minutes:150,days:1,parts:2});
+assert.throws(()=>exposure([{worker:'A',day:'01',minutes:481}]));
+assert.throws(()=>exposure([{worker:'A',day:'01',minutes:300},{worker:'A',day:'01',minutes:200}]));
+assert.deepEqual(stock(10,2,7,5,20),{balance:5,low:true,order:15});
+assert.deepEqual(stock(10,2,1,5,20),{balance:11,low:false,order:0});
+assert.throws(()=>stock(10,0,11,5,20));
+assert.throws(()=>stock(10,0,0,20,5));
+assert.equal(loan(1200,0,12).payment,100);
+assert.equal(loan(15000,6,36).payment,456.33);
+assert.equal(loan(15000,6,36).rows.at(-1).balance,0);
+assert.throws(()=>loan(15000,6,0));
+console.log('11 demo regression checks passed.');
