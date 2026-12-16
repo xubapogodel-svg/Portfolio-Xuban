@@ -25,3 +25,9 @@ Para cambiar orden o destacar un proyecto, editar únicamente el catálogo y eje
 Las comprobaciones revisan archivos generados, traducciones de tarjetas, URLs canónicas, referencias hreflang, enlaces y anclas internos, y cálculos de las demos. No sustituyen pruebas visuales, revisión lingüística, auditoría de privacidad ni comprobación de enlaces externos. GitHub Actions ejecuta estas comprobaciones en cada push a main y pull request. El flujo de publicación de Pages permanece sin cambios: para impedir que una versión defectuosa se publique, comprobar los resultados antes de fusionar cambios; esta acción no bloquea por sí sola el despliegue directo de main.
 
 No publicar datos reales, secretos ni documentos sin anonimizar. Las evidencias deben identificar si son originales, reconstrucciones o datos ficticios.
+
+## Idioma de los enlaces a proyectos externos
+
+En cada ficha, abrir la versión correspondiente al idioma de la ficha cuando el proyecto de destino ofrezca una ruta o parámetro de idioma comprobado. Si no está disponible, elegir castellano si existe; en otro caso, conservar el idioma predeterminado del proyecto. No inventar rutas ni parámetros de localización. Mantener el destino funcional (página de inicio, configurador o demo) y los parámetros necesarios. Revisar los enlaces al añadir proyectos o nuevas traducciones.
+
+VELARIS utiliza `?lang=es` para castellano, `?lang=it` para italiano y la URL sin parámetro para inglés (idioma predeterminado). La ficha en euskera enlaza a castellano porque VELARIS no admite euskera. Los enlaces a Meridian y Vida Organizada conservan su destino actual mientras no se verifique una ruta de idioma compatible.
