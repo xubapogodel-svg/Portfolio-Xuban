@@ -179,3 +179,17 @@ html[lang="eu"] .art-type{overflow-wrap:anywhere}
 
 /* Catalogue-driven hierarchy: keep featured and complementary cards independent of position. */
 @media(min-width:751px){.projects:not(.filtered) .project.compact{grid-column:span 6}.projects:not(.filtered) .project.compact .art{aspect-ratio:2.1;padding:20px}.projects:not(.filtered) .project.compact .art-type{font-size:clamp(22px,3vw,42px)}}
+
+/* Norte Barber Club — authentic, anonymised Wallet evidence. */
+.norte-cover{background:#182824;color:#f6f1e7}
+.norte-cover img{position:absolute;inset:0 6% 0 auto;width:42%;height:100%;object-fit:contain;object-position:center;z-index:-2}
+.norte-cover:before{background:linear-gradient(90deg,#182824 0%,#182824 43%,#18282433 62%,transparent);mask-image:none}
+.norte-cover .art-type{font-family:Georgia,serif;font-weight:400;letter-spacing:-.03em;max-width:52%;color:#e5c27b}
+.norte-cover .art-type span{font:600 .35em/1.5 Arial,sans-serif;letter-spacing:.13em;margin-top:8px;color:#f5f2e7}
+.norte-cover .art-note{max-width:52%}
+.norte-proof-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:center;gap:24px;padding:24px;border-radius:8px;background:#dfe4df}
+.norte-proof-grid a{max-width:360px;width:100%;margin:auto;min-width:0}
+.norte-proof-grid img{display:block;width:100%;height:auto;max-height:520px;object-fit:contain;border-radius:10px;background:transparent}
+@media(min-width:751px){.projects:not(.filtered) .norte-feature{grid-column:span 12}.projects:not(.filtered) .norte-feature .art{aspect-ratio:3.25}.projects:not(.filtered) .norte-feature .art-type{font-size:clamp(38px,6.5vw,82px)}}
+@media(max-width:750px){.norte-proof-grid{gap:14px;padding:16px}.norte-proof-grid img{max-height:440px}}
+@media(max-width:520px){.norte-proof-grid{grid-template-columns:1fr;padding:14px}.norte-proof-grid a{max-width:300px}.norte-proof-grid img{max-height:none}.norte-cover img{right:2%;width:45%}}

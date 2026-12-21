@@ -118,6 +118,35 @@
       }
     },
     {
+      "slug": "norte-barber-club",
+      "category": "Web y apps",
+      "featured": true,
+      "extraClass": "norte-feature",
+      "translations": {
+        "es": {
+          "aria": "Ver caso de estudio de Norte Barber Club",
+          "art": "<div class=\"art norte-cover\"><img alt=\"Tarjeta de Norte Club guardada en Google Wallet con el QR y el ID ocultos\" decoding=\"async\" width=\"691\" height=\"1052\" loading=\"lazy\" src=\"assets/norte-club/wallet.webp\"/><span class=\"art-index\">05 / 09</span><div class=\"art-type\">NORTE<span>BARBER CLUB</span></div><span class=\"art-note\">Google Wallet · Captura real anonimizada</span></div>",
+          "category": "Web y apps",
+          "title": "Norte Barber Club",
+          "description": "Fidelización digital para barberías con QR, Google Wallet y gestión de recompensas."
+        },
+        "eu": {
+          "aria": "Ikusi Norte Barber Club kasu-azterketa",
+          "art": "<div class=\"art norte-cover\"><img alt=\"Google Wallet-en gordetako Norte Club txartela, QR kodea eta identifikatzailea ezkutatuta\" decoding=\"async\" width=\"691\" height=\"1052\" loading=\"lazy\" src=\"../assets/norte-club/wallet.webp\"/><span class=\"art-index\">05 / 09</span><div class=\"art-type\">NORTE<span>BARBER CLUB</span></div><span class=\"art-note\">Google Wallet · Pantaila-argazki anonimizatua</span></div>",
+          "category": "Webguneak eta aplikazioak",
+          "title": "Norte Barber Club",
+          "description": "Ile-apaindegietarako fidelizazio digitala, QR kodeekin, Google Wallet-ekin eta sarien kudeaketarekin."
+        },
+        "en": {
+          "aria": "View Norte Barber Club case study",
+          "art": "<div class=\"art norte-cover\"><img alt=\"Norte Club pass saved in Google Wallet with QR code and ID hidden\" decoding=\"async\" width=\"691\" height=\"1052\" loading=\"lazy\" src=\"../assets/norte-club/wallet.webp\"/><span class=\"art-index\">05 / 09</span><div class=\"art-type\">NORTE<span>BARBER CLUB</span></div><span class=\"art-note\">Google Wallet · Anonymised screenshot</span></div>",
+          "category": "Web and apps",
+          "title": "Norte Barber Club",
+          "description": "Digital loyalty for barbershops with QR codes, Google Wallet and reward management."
+        }
+      }
+    },
+    {
       "slug": "salle-lan",
       "category": "Empresa",
       "featured": false,
