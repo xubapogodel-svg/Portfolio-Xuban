@@ -18,5 +18,7 @@ jobs:
           node-version: '22'
       - name: Validate generated pages and internal links
         run: node .github/portfolio/build.cjs --check
+      - name: Validate SEO metadata and structured data
+        run: node .github/portfolio/test-seo.cjs
       - name: Test financial and stock demonstrations
         run: node .github/portfolio/test-demos.cjs
